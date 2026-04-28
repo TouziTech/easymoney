@@ -1,6 +1,6 @@
 {
   "name": "@touzi-tech/eastmoney",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "东方财富数据 SDK — K线、行情、分时、财报、股票列表",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -29,6 +29,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/touzi-tech/eastmoney"
+    "url": "https://github.com/TouziTech/eastmoney"
   }
 }
